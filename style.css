@@ -1,0 +1,145 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0fdf4;
+  color: #1b4332;
+  line-height: 1.6;
+}
+
+/* Apresentação */
+.apresentacao {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #d8f3dc, #b7e4c7);
+  text-align: center;
+}
+
+.texto-apresentacao h1 {
+  font-size: 2.5rem;
+  color: #2d6a4f;
+}
+
+.texto-apresentacao h2 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #40916c;
+}
+
+.texto-apresentacao p {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #2d6a4f;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #1b4332;
+}
+
+/* Galeria */
+.galeria {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 60px 20px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.item img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 64, 0, 0.2);
+}
+
+.texto {
+  max-width: 500px;
+}
+
+.texto h3 {
+  font-size: 1.5rem;
+  color: #2d6a4f;
+  margin-bottom: 10px;
+}
+
+.texto p {
+  font-size: 1rem;
+  color: #344e41;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #2d6a4f;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .item img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .texto {
+    max-width: 100%;
+  }
+}
+.item {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+}
+
+.item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay personalizado para cada item */
+.item.visible:nth-child(1) {
+  transition-delay: 0.1s;
+}
+.item.visible:nth-child(2) {
+  transition-delay: 0.3s;
+}
+.item.visible:nth-child(3) {
+  transition-delay: 0.5s;
+}
+.item.visible:nth-child(4) {
+  transition-delay: 0.7s;
+}
+
